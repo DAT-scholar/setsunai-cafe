@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setsunai (切ない)</title>
+    <link rel="stylesheet" href="../src/output.css">
+</head>
+<body class="bg-[#EEEEEE]">
+
+  <nav class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex justify-between items-center">
+  
+
+      <h1 class="text-2xl font-bold text-[#889E73]">
+        <a href="index.html">Setsunai</a>
+      </h1>
+  
+
+      <button id="menuBtn" class="md:hidden text-3xl text-gray-700 focus:outline-none">
+        ☰
+      </button>
+  
+
+      <ul id="navMenu" class="hidden md:flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-6 text-gray-700 font-medium">
+        <li><a href="index.html" class="hover:text-[#889E73]">Home</a></li>
+        <li><a href="about.html" class="hover:text-[#889E73]">About</a></li>
+        <li><a href="menu.html" class="hover:text-[#889E73]">Menu</a></li>
+        <li><a href="contacts.html" class="hover:text-[#889E73]">Contacts</a></li>
+      </ul>
+  
+    </div>
+  </nav>
+  
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+    
+  
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("hidden");
+    });
+  </script>
+
+
+  <section
+    class="min-h-screen bg-cover bg-center flex items-center justify-center text-center"
+    style="background-image: url('/images/Cafe\ view\ out.png');"
+  >
+    <div class="bg-black/50 p-10 rounded-lg">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+        Setsunai (切ない)
+      </h2>
+      <p class="mt-4 text-lg text-gray-200">
+        For feelings that linger.
+      </p>
+      <a href="menu.html" class="inline-block mt-6 px-6 py-3 bg-[#4E6C50] text-white rounded-full hover:bg-[#889E73]">
+        Order Now
+      </a>
+    </div>
+  </section>    
+
+
+
+
+  <section class="py-24 mb-24 bg-amber-50">
+
+
+    <h3 class="text-3xl font-semibold text-center text-gray-500 mb-12">
+      Our Story
+    </h3>
+  
+
+    <div class="max-w-3xl mx-auto px-6 text-gray-300 space-y-10 text-lg text-gray-600">
+  
+      <p>
+        <strong>Setsunai (切ない)</strong> was born from a time of quiet hardship.
+        Its owner, carrying unspoken grief and long nights of solitude, found comfort
+        in small, fleeting sweetness, warm drinks, gentle flavors, and moments of stillness.
+      </p>
+  
+      <p>
+        This café was created as a refuge for those who feel the same.
+        A place to rest, to breathe, and to find peace in simplicity, where sadness
+        is not rushed away, but gently held.
+      </p>
+  
+
+
+      <p>
+        Here, every dessert is meant to be enjoyed slowly, and every visit is a reminder
+        that even in longing, there is warmth.
+      </p>
+  
+    </div>
+  
+  </section>  
+
+
+
+
+
+
+
+
+  <section class="py-20 bg-[#FFFFFF] flex justify-center">
+    <h3 class="text-3xl text-[#889E73] font-semibold text-center mb-12 max-w-10xl mx-auto">
+      Setsunai Selections
+    </h3>
+  
+    <div class="max-w-5xl bg-[#EEEEEE] mx-auto flex flex-col md:flex-row items-center gap-10 px-4">
+  
+
+      <div class="carousel w-72 max-w-xs sm:max-w-sm rounded-box shadow-lg">
+        <div class="carousel-item w-full">
+          <img src="/images/Matcha Tiramisu.png" class="w-full rounded-box" />
+        </div>
+        <div class="carousel-item w-full">
+          <img src="/images/Soufflé Pancakes.png" class="w-full rounded-box" />
+        </div>
+        <div class="carousel-item w-full">
+          <img src="/images/Matcha Latte.png" class="w-full rounded-box" />
+        </div>
+        <div class="carousel-item w-full">
+          <img src="/images/Tamago Sando.png" class="w-full rounded-box" />
+        </div>
+        <div class="carousel-item w-full">
+          <img src="/images/Hojicha Cheesecake.png" class="w-full rounded-box" />
+        </div>
+      </div>
+  
+      
+
+      <div class="bg-[#FFFFFF] rounded-box shadow-md p-6 w-full md:w-96">
+        <h4 id="item-title" class="text-2xl text-gray-700 font-semibold mb-2"></h4>
+        <p id="item-desc" class="text-gray-600 mb-6"></p>
+  
+
+        <div class="flex justify-between">
+          <button id="prevBtn" class="btn btn-outline btn-sm bg-[#889E73]">‹ Prev</button>
+          <button id="nextBtn" class="btn btn-outline btn-sm bg-[#889E73]">Next ›</button>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+
+
+
+  
+  <script>
+    const items = [
+      {
+        title: "Matcha Tiramisu",
+        desc: "A delicate blend of mascarpone and premium matcha layered with soft sponge."
+      },
+      {
+        title: "Soufflé Pancakes",
+        desc: "A customer favorite known for its cloud-like texture."
+      },
+      {
+        title: "Matcha Latte",
+        desc: "A classic café staple made with authentic Japanese matcha."
+      },
+      {
+        title: "Tamago Sando",
+        desc: "A simple yet beloved savory bite."
+      },
+      {
+        title: "Hojicha Cheesecake",
+        desc: "A unique dessert loved for its rich, roasted tea flavor."
+      }
+    ];
+  
+    const carousel = document.querySelector(".carousel");
+    const slides = carousel.querySelectorAll(".carousel-item");
+  
+    const titleEl = document.getElementById("item-title");
+    const descEl = document.getElementById("item-desc");
+  
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+  
+    let currentIndex = 0;
+  
+    function updateInfo() {
+      titleEl.textContent = items[currentIndex].title;
+      descEl.textContent = items[currentIndex].desc;
+  
+      slides[currentIndex].scrollIntoView({
+        behavior: "smooth",
+        inline: "start"
+      });
+    }
+  
+    prevBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex - 1 + items.length) % items.length;
+      updateInfo();
+    });
+  
+    nextBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % items.length;
+      updateInfo();
+    });
+  
+    updateInfo();
+  </script>
+  
+
+
+
+  
+    
+    
+  
+  
+          
+
+
+
+
+
+  <footer class="bg-stone-800 text-gray-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center">
+      
+      <p>© 2026 Setsunai Café. All rights reserved.</p>
+
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="contacts.html" class="hover:text-white">Contact Us</a>
+
+      </div>
+
+    </div>
+  </footer>
+
+ 
+
+</body>
+</html>
